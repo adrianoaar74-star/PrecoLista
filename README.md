@@ -3,7 +3,9 @@
 Aplicativo Android simples no padrão **Google Material Design 3 (material.io)** para montar sua lista de compras escaneando etiquetas de preço do supermercado com a câmera — **100% offline**.
 
 ## Download do APK
-Baixe a versão mais recente (`PrecoLista.apk`, 53 MB, com OCR integrado offline) na aba **[Releases](../../releases/latest)**.
+**[⬇️ Baixar PrecoLista.apk (53 MB — versão 1.0.0 offline)](https://github.com/adrianoaar74-star/PrecoLista/raw/download/PrecoLista.apk)**
+
+Você também pode acessar o arquivo diretamente pela branch [`download`](https://github.com/adrianoaar74-star/PrecoLista/tree/download) ou pela página de **[Releases](https://github.com/adrianoaar74-star/PrecoLista/releases/latest)**.
 
 > Requisitos: Android 7.0 (API 24) ou superior. Ao instalar o APK diretamente no celular, permita a instalação de fontes desconhecidas quando solicitado pelo sistema.
 
